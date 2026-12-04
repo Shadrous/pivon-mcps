@@ -1,0 +1,14 @@
+[package]
+name = "mcp-kit"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Reusable offline stdio JSON-RPC 2.0 MCP server kit for Pivon first-party MCPs"
+
+[dependencies]
+anyhow.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+
+[dev-dependencies]
+tempfile.workspace = true
