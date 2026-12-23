@@ -19,19 +19,19 @@
         "version": "0.1.0",
         "targets": {
           "aarch64-apple-darwin": {
-            "url": "https://github.com/pivon-ai/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-aarch64-apple-darwin.tar.gz",
+            "url": "https://github.com/Shadrous/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-aarch64-apple-darwin.tar.gz",
             "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
           },
           "x86_64-apple-darwin": {
-            "url": "https://github.com/pivon-ai/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-apple-darwin.tar.gz",
+            "url": "https://github.com/Shadrous/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-apple-darwin.tar.gz",
             "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
           },
           "x86_64-unknown-linux-gnu": {
-            "url": "https://github.com/pivon-ai/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-unknown-linux-gnu.tar.gz",
+            "url": "https://github.com/Shadrous/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-unknown-linux-gnu.tar.gz",
             "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
           },
           "x86_64-pc-windows-msvc": {
-            "url": "https://github.com/pivon-ai/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-pc-windows-msvc.zip",
+            "url": "https://github.com/Shadrous/pivon-mcps/releases/download/v0.1.0/pivon-mcp-office-x86_64-pc-windows-msvc.zip",
             "sha256": "0000000000000000000000000000000000000000000000000000000000000000"
           }
         }

@@ -1,6 +1,6 @@
 # pivon-mcps
 
-First-party offline curated MCP servers for [Pivon](https://github.com/pivon-ai/pivon).
+First-party offline curated MCP servers for [Pivon](https://github.com/Shadrous/pivon).
 
 ## Crates
 
