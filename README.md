@@ -29,3 +29,7 @@ cargo test --workspace
 cargo clippy --workspace --all-targets -- -D warnings
 cargo build -p pivon-mcp-office
 ```
+
+## License
+
+Licensed under the [Apache License 2.0](LICENSE).
